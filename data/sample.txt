@@ -1,0 +1,7 @@
+Machine learning is a field of artificial intelligence that focuses on building systems that learn from data.
+
+Deep learning is a subset of machine learning that uses neural networks with many layers.
+
+Natural language processing enables machines to understand human language.
+
+Artificial intelligence is the broader concept of machines being able to carry out tasks in a smart way.
